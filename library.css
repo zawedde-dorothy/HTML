@@ -1,0 +1,82 @@
+body{
+    background-color: white;
+    font-family: Arial, sans-serif;
+    margin: 50px;
+    padding: 50px;
+}
+header{
+    background-color: #65b4d8;
+    color: white;
+    padding: 15px;
+    text-align: center;
+    border-radius: 1000px;
+}
+nav a{
+    color: white;
+    margin: 0 15px;
+    text-decoration: none;
+    font-weight: bold;
+}
+nav a:hover{
+    text-decoration: underline;
+    clor: blue;
+}
+section{
+    padding: 20px;
+}
+footer{
+    background-color:#65b4d8 ;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    margin-top: 20px;
+    border-radius: 1000px;
+}
+marquee{
+    font-weight: bold;
+    color: #e74c3c;
+}
+board{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+}
+member{
+    background-color: white;
+    border: 1px solid #ccc;
+    margin: 10px;
+    width: 250px;
+    text-align: center;
+    padding: 10px;
+    border-radius: 8px;
+}
+member img{
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+}
+registration-form{
+    background: white;
+    max-width: 600px;
+    margin: 20px auto;
+    padding: 20px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+}
+registration-form input, registration-form select, registration-form textarea{
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+}
+buttons{
+    text-align: center;
+    margin-top: 15px;
+}
+button:hover{
+    background-color: #1abc9c;
+    
+}
+h3, h2{
+    color: aqua;
+    border: 50px;
+}
